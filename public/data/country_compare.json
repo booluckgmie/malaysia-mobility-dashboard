@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:35:01.188006+00:00",
+  "updated_at": "2026-12-06T22:37:14.689734+00:00",
   "countries": [
     {
       "country": "Malaysia",
@@ -99,9 +99,7 @@
       "fuelSubsidyGDP": 0.0,
       "highlight": false,
       "gdp_usd": 4435162999976.94,
-      "gdp_usd_year": "2025",
-      "population": 123366734,
-      "population_year": "2025"
+      "gdp_usd_year": "2025"
     }
   ],
   "normalised": {
