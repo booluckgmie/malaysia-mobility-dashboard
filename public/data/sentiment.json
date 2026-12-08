@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-06T22:37:14.478479+00:00",
+  "generated_at": "2026-12-08T04:46:49.058728+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
   "overall_score": 77,
-  "summary": "Mobility is returning to near‑normal levels (MF‑Index 72) and PT usage is at 1.29 million trips per day, but the work‑from‑home mandate is delivering far less fuel savings than modelled. High‑risk sectors (logistics, construction, retail) remain highly mobile, posing congestion and emissions challenges that require targeted policy adjustments.",
+  "summary": "Mobility remains near‑normal with the MF‑Index at 72 and PT ridership only modestly below pre‑pandemic levels, but actual fuel‑saving outcomes are far below targets and high‑risk sectors continue to exhibit elevated mobility. Targeted policy tweaks can sustain the recovery while improving fuel‑efficiency and equity.",
   "signals": [
     {
       "dimension": "fuel_savings_impact",
       "score": 30,
       "dir": "negative",
-      "detail": "The theoretical ceiling of 35.7 million litres saved per week translates to only 334,000 litres actually saved in the first week of the mandate (~1% of the target), indicating that current WFH compliance is insufficient to generate meaningful fuel savings."
+      "detail": "The theoretical ceiling of 35.7 M L/week saved is starkly contrasted by the measured 334 k L in the first week (~1% of the ceiling), indicating weak compliance and limited real‑world fuel‑saving impact despite high fuel prices."
     },
     {
       "dimension": "pt_ridership_effects",
       "score": 70,
-      "dir": "neutral",
-      "detail": "Daily PT trips of 1.29 million represent roughly 90 % of pre‑pandemic daily levels, reflecting a solid rebound but still shy of the 2019 baseline of 1.43 million trips per day."
+      "dir": "positive",
+      "detail": "Daily PT trips total 1.29 M, roughly 10% below the 2019 baseline of 1.43 M but still robust, showing that public transport remains a core mobility pillar; however the slight dip signals a need for service enhancements to recapture pre‑pandemic levels."
     },
     {
       "dimension": "economic_risk",
-      "score": 45,
+      "score": 40,
       "dir": "negative",
-      "detail": "Mobility scores above 85 in logistics, construction and retail signal high exposure to congestion, fuel cost volatility and emissions, raising short‑term economic risk despite overall MF‑Index improvement."
+      "detail": "Retail & Services, Logistics, and Construction report mobility scores of 85‑95 with HIGH risk, suggesting potential congestion, emissions spikes, and strain on supply chains if left unchecked."
     },
     {
       "dimension": "policy_equity",
-      "score": 40,
+      "score": 35,
       "dir": "negative",
-      "detail": "WFH adoption is uneven: public sector 60 % versus retail 15 % and logistics 8 %, creating equity gaps where lower‑wage, high‑mobility workers bear disproportionate travel burdens."
+      "detail": "WFH adoption is uneven: 60% in Public & GLCs (LOW risk) versus 8‑15% in high‑risk sectors, creating an equity gap where workers in the most mobile industries cannot benefit from remote‑work reductions."
     },
     {
       "dimension": "long_term_modal_shift",
       "score": 55,
       "dir": "neutral",
-      "detail": "High fuel prices (RON95 RM3.42/L) and a perfect fuel‑policy score suggest price pressure could encourage modal shift, yet PT ridership remains below pre‑COVID levels and private car use is likely sustaining, limiting a decisive long‑term shift."
+      "detail": "Elevated RON95 (RM3.42/L) and diesel prices may incentivise a shift to PT, yet the low actual fuel‑saving compliance dampens the expected modal shift; sustained price signals combined with improved PT service could strengthen long‑term transition."
     }
   ],
-  "recommendation": "Introduce tiered incentives for WFH in high‑risk sectors (target 30 % adoption in logistics, construction and retail within 6 months) and implement congestion pricing in major corridors to fund PT service upgrades. Aim to raise daily PT ridership to 1.45 million trips by end‑2027 and achieve a measurable fuel‑saving of at least 5 million litres per week.",
-  "data_date": "2026-12-06",
+  "recommendation": "Introduce enforceable WFH quotas for Retail, Logistics and Construction (minimum 30% by Q2 2027) and tie a modest fuel‑efficiency rebate to verified weekly savings (target 5% of theoretical ceiling within 6 months). Simultaneously, allocate RM200 M to expand PT capacity and fare incentives to lift daily ridership back to pre‑pandemic levels by mid‑2027.",
+  "data_date": "2026-12-08",
   "alert": null
 }

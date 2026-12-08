@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:37:05.107591+00:00",
+  "updated_at": "2026-12-08T04:46:40.133821+00:00",
   "mf_index": {
     "score": 72,
     "components": {
@@ -958,7 +958,7 @@
   },
   "wfh_policy": {
     "start_date": "2026-04-15",
-    "days_active": 235,
+    "days_active": 237,
     "adoption_estimate_pct": 60.0
   },
   "api_sources": {
