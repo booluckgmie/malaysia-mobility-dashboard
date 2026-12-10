@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:38:16.960399+00:00",
+  "updated_at": "2026-12-10T06:04:17.729735+00:00",
   "mf_index": {
     "score": 72,
     "components": {
@@ -693,13 +693,8 @@
   },
   "fuel": {
     "latest_ron95": 3.42,
-    "latest_diesel": 4.42,
+    "latest_diesel": 4.37,
     "history": [
-      {
-        "date": "2026-07-23",
-        "ron95": 3.62,
-        "diesel": 4.42
-      },
       {
         "date": "2026-07-30",
         "ron95": 3.82,
@@ -794,6 +789,11 @@
         "date": "2026-12-03",
         "ron95": 3.42,
         "diesel": 4.42
+      },
+      {
+        "date": "2026-12-10",
+        "ron95": 3.42,
+        "diesel": 4.37
       }
     ],
     "historical_extended": [
@@ -958,7 +958,7 @@
   },
   "wfh_policy": {
     "start_date": "2026-04-15",
-    "days_active": 238,
+    "days_active": 239,
     "adoption_estimate_pct": 60.0
   },
   "api_sources": {

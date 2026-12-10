@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-09T01:38:28.355364+00:00",
+  "generated_at": "2026-12-10T06:04:31.215784+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
-  "overall_score": 77,
-  "summary": "Mobility is stabilising at a near‑normal MF‑Index of 72, with public transport usage recovering to about 90% of pre‑pandemic levels. However, actual fuel savings from the work‑from‑home mandate are far below the theoretical ceiling, and high‑mobility sectors remain exposed to congestion and emissions risks.",
+  "overall_score": 48,
+  "summary": "Mobility is stabilising at a near‑normal MF‑Index of 72, but fuel‑saving outcomes remain far below expectations and high‑risk sectors show limited remote‑work adoption. Public transport is rebounding but still trails pre‑pandemic levels, highlighting the need for targeted policy tweaks.",
   "signals": [
     {
       "dimension": "fuel_savings_impact",
       "score": 30,
       "dir": "negative",
-      "detail": "The modelled ceiling of 35.7 M L/week saved is not being realised; only 334 k L were reported in the first week of the mandate, roughly 1% of the target, indicating negligible real‑world fuel‑saving impact."
+      "detail": "Measured fuel savings of 334,000 L in the first week represent only ~1 % of the modelled ceiling of 35.7 M L/week, indicating that the WFH mandate’s fuel‑saving impact is currently minimal."
     },
     {
-      "dimension": "pt_ridership_effects",
+      "dimension": "public_transport_ridership",
       "score": 70,
       "dir": "neutral",
-      "detail": "Daily PT trips reached 1.29 M, about 90% of the pre‑COVID daily average (≈1.43 M). Ridership component of the MF‑Index is 75.9, showing solid recovery but still short of the 2019 baseline of 522 M annual trips."
+      "detail": "Daily PT trips of 1.29 M are about 10 % below the pre‑pandemic daily average (~1.43 M), showing a modest rebound but still short of historic levels."
     },
     {
       "dimension": "economic_risk",
       "score": 45,
       "dir": "negative",
-      "detail": "Logistics, construction and retail sectors exhibit mobility scores above 85 and high risk classifications, signalling potential congestion, productivity losses and heightened emissions if travel patterns remain unchanged."
+      "detail": "High mobility scores (85‑95) in Retail, Logistics and Construction signal elevated congestion and productivity risk, especially as these sectors have low WFH adoption."
     },
     {
       "dimension": "policy_equity",
       "score": 40,
       "dir": "negative",
-      "detail": "WFH adoption is uneven: public & GLCs at 60% versus retail (15%), logistics (8%) and construction (5%). The disparity limits the equity of the current mandate and leaves high‑risk workers exposed to commuting burdens."
+      "detail": "WFH rates are concentrated in low‑risk public/GLC jobs (60 %) while high‑risk sectors remain below 15 %, creating an equity gap in exposure to commuting burdens."
     },
     {
       "dimension": "long_term_modal_shift",
-      "score": 65,
-      "dir": "positive",
-      "detail": "Elevated fuel prices (RON95 RM 3.42/L, up from RM 2.20 in 2019) create a price signal that could encourage a shift to public transport and non‑motorised modes, but the weak fuel‑saving outcomes and high mobility in key sectors temper the shift's momentum."
+      "score": 55,
+      "dir": "neutral",
+      "detail": "Elevated fuel prices (RON95 RM3.42/L) could incentivise a shift to PT, yet ridership remains below pre‑COVID levels, suggesting the modal shift is not yet materialising."
     }
   ],
-  "recommendation": "Introduce tiered WFH incentives targeting logistics, retail and construction to raise sectoral remote work rates to at least 30% within 12 months, while tightening fuel‑efficiency standards and expanding PT capacity to sustain the current ridership recovery. Align fuel tax rebates with verified fuel‑saving milestones to improve compliance and equity.",
-  "data_date": "2026-12-09",
+  "recommendation": "Accelerate compliance monitoring of the WFH mandate and introduce tiered incentives for high‑mobility sectors to increase remote work to at least 30 % by Q2 2027; simultaneously, expand PT service frequency and fare subsidies to capture the latent demand from rising fuel costs, aiming for a 5 % increase in daily ridership by end‑2027.",
+  "data_date": "2026-12-10",
   "alert": null
 }
