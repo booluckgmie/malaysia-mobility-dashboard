@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:04:31.429264+00:00",
+  "updated_at": "2026-12-11T07:54:35.380179+00:00",
   "countries": [
     {
       "country": "Malaysia",
@@ -63,11 +63,7 @@
       "ridershipRecovery2025": 101,
       "mfIndex": 78,
       "fuelSubsidyGDP": 0.5,
-      "highlight": false,
-      "gdp_usd": 1872374961553.15,
-      "gdp_usd_year": "2025",
-      "population": 51684564,
-      "population_year": "2025"
+      "highlight": false
     },
     {
       "country": "Australia",
@@ -80,11 +76,7 @@
       "ridershipRecovery2025": 88,
       "mfIndex": 72,
       "fuelSubsidyGDP": 0.0,
-      "highlight": false,
-      "gdp_usd": 1798518933689.21,
-      "gdp_usd_year": "2025",
-      "population": 27614411,
-      "population_year": "2025"
+      "highlight": false
     },
     {
       "country": "Japan",
@@ -97,11 +89,7 @@
       "ridershipRecovery2025": 96,
       "mfIndex": 82,
       "fuelSubsidyGDP": 0.0,
-      "highlight": false,
-      "gdp_usd": 4435162999976.94,
-      "gdp_usd_year": "2025",
-      "population": 123366734,
-      "population_year": "2025"
+      "highlight": false
     }
   ],
   "normalised": {
