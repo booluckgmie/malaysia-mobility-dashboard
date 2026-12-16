@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-16T07:37:09.225989+00:00",
+  "generated_at": "2026-12-16T22:53:07.568774+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
   "overall_score": 68,
-  "summary": "Mobility is near normal with the MF‑Index at 73 and fuel policy fully compliant, but actual fuel savings from the WFH mandate remain negligible. Public transport ridership is modestly below pre‑pandemic levels, while high‑mobility sectors pose economic and equity risks.",
+  "summary": "Daily public transport ridership is almost back to pre‑pandemic levels and fuel policy compliance remains strong, but actual fuel savings are far below the theoretical ceiling and high‑mobility sectors continue to pose economic and environmental risks.",
   "signals": [
     {
       "dimension": "fuel_savings_impact",
       "score": 30,
       "dir": "negative",
-      "detail": "Real-world fuel saving of 334,000 L in the first week represents <1 % of the modelled ceiling of 35.7 M L, indicating the WFH mandate has negligible impact on fuel consumption to date."
+      "detail": "While the modelled ceiling suggests 35.7 M litres could be saved weekly, only 334 000 litres were actually saved in the first week of the mandate, representing roughly 1% of the potential and indicating minimal real‑world impact."
     },
     {
-      "dimension": "public_transport_ridership",
-      "score": 70,
-      "dir": "neutral",
-      "detail": "Daily PT trips at 1.34 M are about 6‑7 % below the pre‑pandemic daily average (~1.43 M), reflecting a modest dip despite a ridership component of 78.6/100."
+      "dimension": "pt_ridership_effects",
+      "score": 75,
+      "dir": "positive",
+      "detail": "Today's PT ridership of 1.34 million trips per day is about 93% of the 2019 daily average, showing strong recovery but a slight shortfall that could be addressed by targeted service enhancements."
     },
     {
       "dimension": "economic_risk",
-      "score": 40,
+      "score": 45,
       "dir": "negative",
-      "detail": "High mobility scores in Retail & Services (85), Logistics (92) and Construction (95) combined with low WFH adoption (<15 %) signal elevated congestion and emissions risk for key economic sectors."
+      "detail": "Retail & Services, Logistics and Construction sectors exhibit mobility scores above 85 with WFH rates under 15%, signalling heightened congestion, emissions and productivity risk despite overall MF‑Index stability."
     },
     {
       "dimension": "policy_equity",
-      "score": 45,
-      "dir": "negative",
-      "detail": "WFH participation ranges from 60 % in public/GLCs to 5‑15 % in private professions, retail, logistics and construction, exposing an equity gap where lower‑paid workers cannot benefit equally from remote work."
+      "score": 55,
+      "dir": "neutral",
+      "detail": "WFH adoption is uneven: public/GLC employees at 60% versus construction workers at 5%, creating an equity gap where high‑mobility, low‑WFH sectors bear disproportionate travel burdens."
     },
     {
       "dimension": "long_term_modal_shift",
-      "score": 65,
-      "dir": "positive",
-      "detail": "Fuel prices are more than 50 % above 2019 levels (RON95 RM3.42 vs RM2.20), which together with a full‑score fuel policy component may incentivise a gradual shift toward public transport, though ridership has not yet rebounded fully."
+      "score": 50,
+      "dir": "neutral",
+      "detail": "The MF‑Index of 73 and near‑normal ridership suggest limited modal shift despite high RON95 price (RM3.42/L); without further incentives, the current travel mix is likely to persist."
     }
   ],
-  "recommendation": "Increase enforcement and incentives for WFH in high‑mobility sectors to raise actual fuel savings to at least 5 % of the theoretical ceiling within 6 months, while expanding subsidised PT fares to capture latent demand and target a 5 % rise in daily ridership by Q2 2027.",
+  "recommendation": "Introduce tiered fuel levies and targeted subsidies to cut fuel use in high‑mobility sectors by 30% by Q2 2027, expand flexible‑work incentives for Retail, Logistics and Construction, and invest in integrated ticketing and last‑mile solutions to lock in PT ridership gains.",
   "data_date": "2026-12-16",
   "alert": null
 }
