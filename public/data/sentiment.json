@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-21T22:49:55.128870+00:00",
+  "generated_at": "2026-12-22T21:13:58.074720+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
-  "overall_score": 70,
-  "summary": "Mobility is returning to near‑normal levels with the MF‑Index at 73 and PT ridership at 93% of pre‑pandemic daily trips. Fuel prices remain high, but actual fuel‑saving outcomes from the WFH mandate are negligible, exposing economic and environmental risk in high‑mobility sectors.",
+  "overall_score": 65,
+  "summary": "Malaysia's mobility is stabilising at a near‑normal MF‑Index of 73, with public transport usage only modestly below pre‑pandemic levels. However, real fuel‑saving outcomes are far below the theoretical ceiling and sectoral WFH adoption remains highly uneven, posing economic and equity risks.",
   "signals": [
     {
-      "dimension": "fuel savings impact",
-      "score": 20,
+      "dimension": "fuel_savings_impact",
+      "score": 45,
       "dir": "negative",
-      "detail": "The theoretical ceiling of 35.7 M L saved per week contrasts sharply with the measured 334 k L saved in the first week, representing less than 1% of the modelled target and indicating minimal real‑world fuel‑saving impact."
+      "detail": "Only 334,000 L of fuel were saved in the first week of the mandate, roughly 1% of the modelled ceiling of 35.7 M L/week, indicating that the current WFH policy is not translating into meaningful fuel savings despite high fuel prices."
     },
     {
-      "dimension": "PT ridership effects",
-      "score": 80,
-      "dir": "positive",
-      "detail": "Daily public‑transport trips reached 1.34 M, about 93.5% of the 2019 pre‑pandemic level, and the ridership component of the MF‑Index is 78.6, signalling a strong rebound in PT usage."
+      "dimension": "public_transport_ridership",
+      "score": 68,
+      "dir": "neutral",
+      "detail": "Daily PT trips stand at 1.34 M, about 6–7% below the 2019 pre‑pandemic daily average of ~1.43 M, but the ridership component of the MF‑Index remains strong at 78.6, suggesting a stable core of users."
     },
     {
-      "dimension": "economic risk",
+      "dimension": "economic_risk",
       "score": 40,
       "dir": "negative",
-      "detail": "High mobility scores in logistics (92), construction (95) and retail (85) combined with low WFH adoption keep travel demand elevated, raising congestion, emissions and supply‑chain cost pressures."
+      "detail": "High mobility scores (85‑95) in Retail, Logistics, and Construction combined with low WFH rates (5‑15%) raise the risk of congestion, productivity loss, and emissions, especially as these sectors drive economic activity."
     },
     {
-      "dimension": "policy equity",
-      "score": 45,
+      "dimension": "policy_equity",
+      "score": 35,
+      "dir": "negative",
+      "detail": "WFH adoption varies from 60% in Public & GLCs to just 5% in Construction, creating a disparity in exposure to commuting costs and health risks, and signalling an equity gap in current policy implementation."
+    },
+    {
+      "dimension": "long_term_modal_shift",
+      "score": 55,
       "dir": "neutral",
-      "detail": "WFH adoption is uneven: public & GLCs at 60% versus 5‑15% in logistics, construction and retail, creating disparity in exposure to mobility‑related risks and limiting the overall effectiveness of the mandate."
-    },
-    {
-      "dimension": "long-term modal shift",
-      "score": 65,
-      "dir": "positive",
-      "detail": "Elevated RON95 (RM3.37/L) and diesel (RM4.22/L) prices create price‑sensitivity that could encourage a shift to PT, but sustained high mobility in key sectors may blunt long‑term modal change without targeted incentives."
+      "detail": "Elevated fuel prices (RON95 RM3.37/L) could encourage a shift to PT, yet ridership remains below pre‑pandemic levels and low WFH in high‑mobility sectors limits the potential for a sustained modal transition."
     }
   ],
-  "recommendation": "Introduce sector‑specific WFH targets (e.g., 30% adoption in logistics, construction and retail by Q2 2027) and a fuel‑rebate scheme for PT commuters to accelerate modal shift. Simultaneously, expand real‑time PT capacity to absorb the growing demand and monitor fuel‑saving compliance through quarterly audits.",
-  "data_date": "2026-12-21",
+  "recommendation": "Introduce sector‑targeted WFH incentives for Logistics, Retail, and Construction to raise their adoption to at least 30% within 6 months, coupled with a fuel‑saving subsidy that aims for a real weekly saving of 1.5 M L. Simultaneously, expand PT fare discounts and service frequency to lift daily ridership to 1.45 M trips by Q2 2027, supporting a gradual modal shift.",
+  "data_date": "2026-12-22",
   "alert": null
 }
