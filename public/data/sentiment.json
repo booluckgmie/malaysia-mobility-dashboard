@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-23T21:02:38.074876+00:00",
+  "generated_at": "2026-12-24T21:00:25.149775+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
-  "overall_score": 78,
-  "summary": "Mobility is returning to near‑normal levels (MF‑Index 73) and PT ridership is close to pre‑pandemic volumes, but real fuel‑saving outcomes remain negligible and high‑risk sectors continue to drive traffic. Immediate policy tweaks are needed to translate high fuel prices into measurable emissions reductions and to balance sectoral equity.",
+  "overall_score": 65,
+  "summary": "Mobility is near normal with an MF‑Index of 73 and public‑transport ridership at 1.34 million trips daily, roughly 6 % below pre‑pandemic levels. Fuel prices are high but actual fuel savings from the work‑from‑home mandate are negligible, while high‑mobility sectors such as logistics and construction pose elevated economic and emission risks.",
   "signals": [
     {
-      "dimension": "fuel_savings_impact",
+      "dimension": "Fuel Savings Impact",
       "score": 30,
       "dir": "negative",
-      "detail": "The theoretical ceiling of 35.7 M L/week saved is far from reality; only 334 k L were actually saved in the first week of the mandate (~1% of the ceiling), indicating weak compliance and limited emissions benefit."
+      "detail": "The theoretical ceiling of 35.7 million litres saved per week is far from reality; only about 334,000 litres were recorded in the first week, indicating that price signals have not yet translated into measurable fuel reductions."
     },
     {
-      "dimension": "public_transport_ridership",
-      "score": 65,
+      "dimension": "Public Transport Ridership",
+      "score": 70,
       "dir": "neutral",
-      "detail": "Daily PT trips reached 1.34 M, projecting ~487 M trips annually—slightly below the 2025 recovery level (506 M) and pre‑pandemic (522 M) but still a strong rebound, suggesting resilience of PT despite high fuel prices."
+      "detail": "Daily PT trips stand at 1.34 M, about 6 % below the 2019 baseline, reflecting a modest rebound but still short of pre‑pandemic utilisation, suggesting room for further recovery."
     },
     {
-      "dimension": "economic_risk",
+      "dimension": "Economic Risk",
       "score": 45,
       "dir": "negative",
-      "detail": "High mobility scores in Logistics (92), Construction (95) and Retail (85) combined with low WFH adoption (<10%) keep exposure to congestion and fuel cost volatility high, posing a risk to economic stability."
+      "detail": "High mobility scores in logistics (92), construction (95) and retail (85) indicate sustained travel intensity, raising congestion, productivity and emissions risks for the economy."
     },
     {
-      "dimension": "policy_equity",
+      "dimension": "Policy Equity",
       "score": 40,
       "dir": "negative",
-      "detail": "WFH adoption is uneven: Public & GLCs at 60% versus Retail (15%), Logistics (8%) and Construction (5%). This disparity limits the overall mobility reduction and creates equity concerns across sectors."
+      "detail": "WFH adoption is uneven: public & GLCs achieve 60% while retail/services lag at 15%, creating unequal exposure to fuel costs and mobility burdens across sectors."
     },
     {
-      "dimension": "long_term_modal_shift",
+      "dimension": "Long‑Term Modal Shift",
       "score": 55,
       "dir": "neutral",
-      "detail": "Elevated RON95 price (RM3.37/L) creates price pressure for private car use, yet low actual fuel savings and persistent high‑risk sector travel dampen a sustained shift toward PT or low‑emission modes."
+      "detail": "While the fuel‑policy component scores a perfect 100, the lack of real fuel savings and only modest PT recovery suggest that high fuel prices alone are insufficient to drive a durable shift away from private vehicle use."
     }
   ],
-  "recommendation": "Introduce a tiered PT fare subsidy targeting workers in high‑risk sectors to boost ridership, and launch a compliance incentive scheme aiming to achieve at least 5% of the theoretical fuel‑saving ceiling (≈1.8 M L/week) within six months. Simultaneously, expand low‑emission vehicle credits for Logistics and Construction to reduce sectoral risk.",
-  "data_date": "2026-12-23",
+  "recommendation": "Introduce targeted incentives for high‑mobility sectors to adopt staggered shifts and low‑carbon logistics, set a sector‑wide WFH target of at least 30% for retail/services and logistics by Q2 2027, and launch a conditional fuel rebate linked to verified emissions reductions to convert price signals into tangible savings.",
+  "data_date": "2026-12-24",
   "alert": null
 }

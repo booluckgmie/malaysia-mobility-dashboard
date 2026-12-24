@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:02:29.134417+00:00",
+  "updated_at": "2026-12-24T21:00:05.893703+00:00",
   "mf_index": {
     "score": 73,
     "components": {
@@ -696,11 +696,6 @@
     "latest_diesel": 4.22,
     "history": [
       {
-        "date": "2026-08-06",
-        "ron95": 3.77,
-        "diesel": 4.57
-      },
-      {
         "date": "2026-08-13",
         "ron95": 3.62,
         "diesel": 4.47
@@ -792,6 +787,11 @@
       },
       {
         "date": "2026-12-17",
+        "ron95": 3.37,
+        "diesel": 4.22
+      },
+      {
+        "date": "2026-12-24",
         "ron95": 3.37,
         "diesel": 4.22
       }
@@ -958,7 +958,7 @@
   },
   "wfh_policy": {
     "start_date": "2026-04-15",
-    "days_active": 252,
+    "days_active": 253,
     "adoption_estimate_pct": 60.0
   },
   "api_sources": {
