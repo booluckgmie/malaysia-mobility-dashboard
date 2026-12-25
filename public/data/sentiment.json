@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-24T21:00:25.149775+00:00",
+  "generated_at": "2026-12-25T21:04:54.305612+00:00",
   "model": "openai/gpt-oss-120b",
   "source": "groq",
   "overall_sentiment": "cautiously_optimistic",
-  "overall_score": 65,
-  "summary": "Mobility is near normal with an MF‑Index of 73 and public‑transport ridership at 1.34 million trips daily, roughly 6 % below pre‑pandemic levels. Fuel prices are high but actual fuel savings from the work‑from‑home mandate are negligible, while high‑mobility sectors such as logistics and construction pose elevated economic and emission risks.",
+  "overall_score": 68,
+  "summary": "Mobility is near normal with a MF-Index of 73 and PT ridership only modestly below pre‑pandemic levels, while fuel policy scores remain perfect. However, real‑world fuel savings are far below the theoretical ceiling and high‑risk sectors show limited WFH adoption, posing economic and equity challenges.",
   "signals": [
     {
-      "dimension": "Fuel Savings Impact",
+      "dimension": "fuel_savings_impact",
       "score": 30,
       "dir": "negative",
-      "detail": "The theoretical ceiling of 35.7 million litres saved per week is far from reality; only about 334,000 litres were recorded in the first week, indicating that price signals have not yet translated into measurable fuel reductions."
+      "detail": "The modelled ceiling of 35.7 M litres/week translates to a 42% MCO‑peak saving, yet only 334 000 L were actually saved in the first week—a compliance of roughly 1%, indicating that fuel‑saving policies are not delivering measurable results yet."
     },
     {
-      "dimension": "Public Transport Ridership",
+      "dimension": "pt_ridership_effects",
       "score": 70,
       "dir": "neutral",
-      "detail": "Daily PT trips stand at 1.34 M, about 6 % below the 2019 baseline, reflecting a modest rebound but still short of pre‑pandemic utilisation, suggesting room for further recovery."
+      "detail": "Daily PT trips stand at 1.34 M, about 6% below the pre‑pandemic daily average (~1.43 M). The ridership component of the MF‑Index remains strong (78.6/100), suggesting resilience but also highlighting a modest shortfall that needs attention."
     },
     {
-      "dimension": "Economic Risk",
-      "score": 45,
-      "dir": "negative",
-      "detail": "High mobility scores in logistics (92), construction (95) and retail (85) indicate sustained travel intensity, raising congestion, productivity and emissions risks for the economy."
-    },
-    {
-      "dimension": "Policy Equity",
+      "dimension": "economic_risk",
       "score": 40,
       "dir": "negative",
-      "detail": "WFH adoption is uneven: public & GLCs achieve 60% while retail/services lag at 15%, creating unequal exposure to fuel costs and mobility burdens across sectors."
+      "detail": "Retail & Services, Logistics, and Construction exhibit mobility scores of 85‑95 with WFH rates under 15%, exposing these high‑risk sectors to fuel price volatility (RON95 at RM3.37/L) and limiting their ability to curb travel‑related costs."
     },
     {
-      "dimension": "Long‑Term Modal Shift",
+      "dimension": "policy_equity",
+      "score": 45,
+      "dir": "negative",
+      "detail": "WFH adoption varies sharply—from 60% in Public & GLCs to 5% in Construction—creating unequal burdens across the economy and reducing the overall effectiveness of the remote‑work mandate."
+    },
+    {
+      "dimension": "long_term_modal_shift",
       "score": 55,
       "dir": "neutral",
-      "detail": "While the fuel‑policy component scores a perfect 100, the lack of real fuel savings and only modest PT recovery suggest that high fuel prices alone are insufficient to drive a durable shift away from private vehicle use."
+      "detail": "Elevated fuel prices could incentivise a shift to public transport, yet ridership remains slightly below pre‑COVID levels. Without targeted incentives, the anticipated modal shift may stall."
     }
   ],
-  "recommendation": "Introduce targeted incentives for high‑mobility sectors to adopt staggered shifts and low‑carbon logistics, set a sector‑wide WFH target of at least 30% for retail/services and logistics by Q2 2027, and launch a conditional fuel rebate linked to verified emissions reductions to convert price signals into tangible savings.",
-  "data_date": "2026-12-24",
+  "recommendation": "Introduce sector‑specific incentives (e.g., fuel tax rebates and low‑emission vehicle subsidies) for Logistics, Retail, and Construction to boost real fuel savings to at least 5% of the theoretical ceiling within three months. Expand flexible WFH provisions for high‑mobility sectors and launch a PT fare‑discount program aimed at restoring daily ridership to pre‑pandemic levels by 2027.",
+  "data_date": "2026-12-25",
   "alert": null
 }
