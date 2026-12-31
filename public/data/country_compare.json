@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:47:20.441139+00:00",
+  "updated_at": "2026-12-31T21:42:22.931116+00:00",
   "countries": [
     {
       "country": "Malaysia",
@@ -13,6 +13,8 @@
       "mfIndex": 58,
       "fuelSubsidyGDP": 1.8,
       "highlight": true,
+      "gdp_usd": 472730756806.516,
+      "gdp_usd_year": "2025",
       "population": 35977838,
       "population_year": "2025"
     },
@@ -97,7 +99,9 @@
       "fuelSubsidyGDP": 0.0,
       "highlight": false,
       "gdp_usd": 4435162999976.94,
-      "gdp_usd_year": "2025"
+      "gdp_usd_year": "2025",
+      "population": 123366734,
+      "population_year": "2025"
     }
   ],
   "normalised": {
